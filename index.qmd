@@ -29,14 +29,14 @@ listing:
 Ian Gault
 :::
 
-# A scientist who builds data systems. {.hero-headline .unnumbered .unlisted}
+# I make scientific data work faster and easier to trust. {.hero-headline .unnumbered .unlisted}
 
 ::: {.hero-credentials}
 MSc Analytical & Environmental Toxicology (U of A) · Master of Data Science (UBC) · Registered Professional Biologist (RPBio)
 :::
 
 ::: {.hero-tagline}
-I build pipelines, models, apps, and reports for laboratory, clinical, and environmental data. I started at the bench in analytical toxicology, so I understand how the numbers were made before I model them.
+I build pipelines, models, apps, and reports for laboratory, clinical, and environmental data. My pipelines replace manual spreadsheet work and cut repeat analysis time by roughly half. I started at the bench in analytical toxicology and understand how data-generation informs modeling.
 :::
 
 ::: {.hero-buttons}
@@ -52,27 +52,23 @@ I build pipelines, models, apps, and reports for laboratory, clinical, and envir
 ::: {.proof-strip}
 
 ::: {.proof-item}
-[30+ projects of experience]{.proof-lead}
+[Rule-based QA/QC]{.proof-lead}
 
-in analysis and reporting over six years of regulated monitoring and risk assessment for oil sands, mining, municipal wastewater, and contaminated sites, including a US EPA Superfund site. I develop reusable, modular workflows that make each analysis faster and easier to extend to future projects.
+Replaced manual spot-checks and copy-paste review of large Excel files with a rule-based pipeline, creating an automated and riguoruous workbook of formatted, report-ready tables (adopted on 2 more projects beyond the one it was built for).
 :::
 
 ::: {.proof-item}
-[Research scientist training]{.proof-lead}
+[Reusable frameworks]{.proof-lead}
 
-study design, biotic and abiotic environmental field sampling, sample extraction, mass spectrometry, bioanalytical methods, cell culture, water chemistry, toxicology, and human research, with 2 peer-reviewed publications and a hospital research partnership in IBD.
+Built R frameworks for ETL, harmonization, statistics, data visualization and reporting, making one-off tasks a systematic process and cutting repeat analysis time by about half. Experience in change management for junior and senior staff.
 :::
 
 ::: {.proof-item}
-[Modern data science]{.proof-lead}
+[Methods that fit the data]{.proof-lead}
 
-statistical modelling (descriptive, inferential, and Bayesian), machine learning (classification, clustering, and deep learning), spatial and temporal analysis, data visualization, data infrastructure (cloud computing on AWS, CI/CD, PySpark, and DuckDB), and LLM tooling.
+Knowledge of probability and statistics to match statistical models to patterns in the data (GAMs, seasonality, changepoints, PCA) and to check their assumptions, uncovering deeper insights with justified approaches that support regulatory decisions.
 :::
 
-:::
-
-::: {.principle}
-Data are observations of the real world; models are abstractions of it. Good data science connects the two through careful measurement, rigorous modelling, and thoughtful presentation and interpretation.
 :::
 
 ::: {.how-i-work}
@@ -137,6 +133,38 @@ Document steps; create reproducible environments; communicate results clearly en
 
 :::
 
+::: {.principle}
+Data are observations of the real world; models are abstractions of it. Good data science connects the two through careful measurement, rigorous modelling, and thoughtful presentation and interpretation.
+:::
+
+::: {.background}
+
+## Experience and training
+
+:::
+
+::: {.proof-strip}
+
+::: {.proof-item}
+[20+ projects of experience]{.proof-lead}
+
+in analysis and reporting over six years of regulated monitoring and risk assessment for oil sands, mining, municipal wastewater, and contaminated sites, including a US EPA Superfund site. I develop reusable, modular workflows that make each analysis faster and easier to extend to future projects.
+:::
+
+::: {.proof-item}
+[Research scientist training]{.proof-lead}
+
+study design, biotic and abiotic environmental field sampling, sample extraction, mass spectrometry, bioanalytical methods, cell culture, water chemistry, toxicology, and human research, with 2 peer-reviewed publications and a hospital research partnership in IBD.
+:::
+
+::: {.proof-item}
+[Modern data science]{.proof-lead}
+
+statistical modelling (descriptive, inferential, and Bayesian), machine learning (classification, clustering, and deep learning), spatial and temporal analysis, data visualization, data infrastructure (cloud computing on AWS, CI/CD, PySpark, and DuckDB), and LLM tooling.
+:::
+
+:::
+
 ::: {.featured}
 
 ## Featured projects
@@ -152,7 +180,7 @@ Document steps; create reproducible environments; communicate results clearly en
 
 ## What I'm looking for
 
-I'm looking for roles where I'm responsible for the pipelines and analysis behind scientific decisions, on teams working with lab, clinical, or environmental data.
+I'm looking for a role on a team that works with lab, field, clinical, or monitoring data, where I can turn the manual, repeated parts of the work into pipelines people trust and keep using.
 
 ::: {.hero-buttons}
 [Email me](mailto:iggault@gmail.com){.btn .btn-primary}

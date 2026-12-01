@@ -392,6 +392,12 @@ h1.hero-headline {
 }
 
 /* What I'm looking for */
+.background {
+  max-width: 1100px;
+  margin: 0 auto 1rem;
+  padding: 0 1.5rem;
+}
+
 .looking-for {
   max-width: 1200px;
   margin: 0 auto 3.5rem;

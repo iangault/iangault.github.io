@@ -193,7 +193,7 @@
     "href": "resume.html#experience",
     "title": "Resume",
     "section": "Experience",
-    "text": "Experience\nEnvironmental Scientist | WSP, Vancouver, BC | Jul 2022 – Aug 2025\n\nDelivered environmental monitoring studies and regulatory reporting for 10+ clients across the metals, coal, and wastewater sectors, managing multiple concurrent programs as lead data analyst across the full project lifecycle (proposal, execution, analysis, and reporting) and contributing to contract renewals exceeding $200k.\nInitiated the team’s shift from manual Excel-based analysis to reproducible, Git-versioned collaborative development, and mentored four junior staff; replaced ad hoc QA/QC review with a rule-based pipeline used on multiple projects.\nBuilt reusable R frameworks (ETL, harmonization, statistical analysis, reporting) adopted across 2–3 projects, and automated the conversion of analyses into interactive HTML reports and client-ready tables for senior review.\nApplied statistical and machine-learning methods (trend detection, spatial and multivariate analysis, unsupervised learning) to flag environmental changes and support regulatory determinations.\nServed as lead data scientist on a small team, advising senior leadership on study design and analytical approach.\n\nEnvironmental Specialist | Hatfield Consultants, North Vancouver, BC | May 2019 – Jun 2022\n\nApplied a weight-of-evidence approach across contaminated-site ecological risk assessments and monitoring projects, synthesizing complex water, sediment, and biota datasets into defensible reports for regulators.\nCoordinated end-to-end data pipelines for 10+ clients, from field sample collection and contract lab analysis to R-based ETL and analysis-ready outputs, gaining familiarity with provincial and federal regulatory requirements.\nContributed to study design and field data collection across 5+ projects, and stepped into an expanded assistant project manager role across 3 concurrent programs during a period of team understaffing, meeting deadlines.\n\nGraduate Research Assistant | University of Alberta, Edmonton, AB | Jan 2015 – Jan 2019\n\nConducted high-throughput human cell-line cytotoxicity screening (RTCA) and yeast estrogen/androgen screens (YES/YAS) to characterize the toxicity and endocrine activity of oil sands process-affected water.\nCharacterized unknown chemical mixtures using high-resolution Orbitrap mass spectrometry, linking analytical signals with biological responses through effect-directed analysis; carried the project through to publication (see Publications)."
+    "text": "Experience\nEnvironmental Scientist | WSP, Vancouver, BC | Jul 2022 – Aug 2025\n\nDelivered environmental monitoring studies and regulatory reporting for 10+ clients across the metals, coal, and wastewater sectors, managing multiple concurrent programs as lead data analyst across the full project lifecycle (proposal, execution, analysis, and reporting) and contributing to contract renewals exceeding $200k.\nInitiated the team’s shift from manual Excel-based analysis to reproducible, Git-versioned collaborative development, and mentored four junior staff; replaced ad hoc QA/QC review with a rule-based pipeline used on multiple projects.\nBuilt reusable R frameworks (ETL, harmonization, statistical analysis, reporting) adopted across 5 projects, and automated the conversion of analyses into interactive HTML reports and client-ready tables for senior review.\nApplied statistical and machine-learning methods (trend detection, spatial and multivariate analysis, unsupervised learning) to flag environmental changes and support regulatory determinations.\nServed as lead data scientist on a small team, advising senior leadership on study design and analytical approach.\n\nEnvironmental Specialist | Hatfield Consultants, North Vancouver, BC | May 2019 – Jun 2022\n\nApplied a weight-of-evidence approach across contaminated-site ecological risk assessments and monitoring projects, synthesizing complex water, sediment, and biota datasets into defensible reports for regulators.\nCoordinated end-to-end data pipelines for 10+ clients, from field sample collection and contract lab analysis to R-based ETL and analysis-ready outputs, gaining familiarity with provincial and federal regulatory requirements.\nContributed to study design and field data collection across 5+ projects, and stepped into an expanded assistant project manager role across 3 concurrent programs during a period of team understaffing, meeting deadlines.\n\nGraduate Research Assistant | University of Alberta, Edmonton, AB | Jan 2015 – Jan 2019\n\nConducted high-throughput human cell-line cytotoxicity screening (RTCA) and yeast estrogen/androgen screens (YES/YAS) to characterize the toxicity and endocrine activity of oil sands process-affected water.\nCharacterized unknown chemical mixtures using high-resolution Orbitrap mass spectrometry, linking analytical signals with biological responses through effect-directed analysis; carried the project through to publication (see Publications)."
   },
   {
     "objectID": "resume.html#selected-projects",
@@ -331,30 +331,30 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "A scientist who builds data systems.",
+    "title": "I make scientific data work faster and easier to trust.",
     "section": "",
-    "text": "Ian Gault\n\n\n\n\nMSc Analytical & Environmental Toxicology (U of A) · Master of Data Science (UBC) · Registered Professional Biologist (RPBio)\n\n\nI build pipelines, models, apps, and reports for laboratory, clinical, and environmental data. I started at the bench in analytical toxicology, so I understand how the numbers were made before I model them.\n\n\nSee my projects Resume Publications"
+    "text": "Ian Gault\n\n\n\n\nMSc Analytical & Environmental Toxicology (U of A) · Master of Data Science (UBC) · Registered Professional Biologist (RPBio)\n\n\nI build pipelines, models, apps, and reports for laboratory, clinical, and environmental data. My pipelines replace manual spreadsheet work and cut repeat analysis time by roughly half. I started at the bench in analytical toxicology and understand how data-generation informs modeling.\n\n\nSee my projects Resume Publications"
   },
   {
     "objectID": "index.html#how-i-work",
     "href": "index.html#how-i-work",
-    "title": "A scientist who builds data systems.",
+    "title": "I make scientific data work faster and easier to trust.",
     "section": "How I work",
     "text": "How I work\nFrom how the data were generated to the decisions they support. Each step starts from a problem I’ve seen in scientific data work.\n\n\nMeasure\n“This result looks wrong, and nobody can say why.”\nStart with how the data were generated: instruments, detection limits, and sampling design.\nFor example MSc research in analytical toxicology\n\n\nEngineer\n“We rebuild the same analysis by hand every year.”\nTurn messy, multi-source data into reproducible, tested pipelines with built-in QA/QC checks.\nFor example Water Quality Harmonization\n\n\nModel\n“We’ve collected years of data and only run the standard test.”\nMatch the model to the pattern in the data and check its assumptions before trusting the result.\nFor example Modelling Beyond a Straight Line\n\n\nDeploy\n“The results live in a PDF or on one person’s laptop.”\nBuild reports, dashboards, and apps that people can use without opening the code.\nFor example IBD Mycobiome Dashboard\n\n\nDecide\n“Will this hold up to review?”\nDocument steps; create reproducible environments; communicate results clearly enough to support decisions.\nFor example Six years of consulting"
   },
   {
     "objectID": "index.html#featured-projects",
     "href": "index.html#featured-projects",
-    "title": "A scientist who builds data systems.",
+    "title": "I make scientific data work faster and easier to trust.",
     "section": "Featured projects",
     "text": "Featured projects\n\n\n\n\n\n\n\n\n\n\nIBD Mycobiome Dashboard\n\n\nIBD study data sat in four separate sources. With a UBC capstone team, I built a pipeline and dashboard for BC Children’s Hospital Research Institute.\n\n\n\n\n\n\n\n\n\n\n\n\nWater Quality Data Harmonization Pipeline\n\n\nMulti-lab data arrive with mixed units and naming. I built a reproducible R pipeline that standardizes them. It reflects a pipeline pattern I’ve applied across multiple projects.\n\n\n\n\n\n\n\n\n\n\n\n\nModelling Beyond a Straight Line\n\n\nMany water-quality trends curve, plateau, or shift. I wrote a guide that pairs each method, from piecewise regression to GAMs, with a case study, and covers how to choose which model belongs in a report.\n\n\n\n\n\nNo matching items\n\nSee all projects →"
   },
   {
     "objectID": "index.html#what-im-looking-for",
     "href": "index.html#what-im-looking-for",
-    "title": "A scientist who builds data systems.",
+    "title": "I make scientific data work faster and easier to trust.",
     "section": "What I’m looking for",
-    "text": "What I’m looking for\nI’m looking for roles where I’m responsible for the pipelines and analysis behind scientific decisions, on teams working with lab, clinical, or environmental data.\n\nEmail me LinkedIn Download Resume"
+    "text": "What I’m looking for\nI’m looking for a role on a team that works with lab, field, clinical, or monitoring data, where I can turn the manual, repeated parts of the work into pipelines people trust and keep using.\n\nEmail me LinkedIn Download Resume"
   },
   {
     "objectID": "blog/posts/msc-defense/index.html",
@@ -418,5 +418,19 @@
     "title": "Modelling Beyond a Straight Line",
     "section": "Why it matters for a decision",
     "text": "Why it matters for a decision\nModel choice changes what gets reported and what action follows. A plateau read as ongoing growth can lead to a treatment upgrade nobody needed. A step change read as a gradual trend can send an investigation toward the wrong cause. A flexible model fit to noise can find a trend that isn’t there, and a model that is too simple can miss a real change."
+  },
+  {
+    "objectID": "index.html#scientist-first",
+    "href": "index.html#scientist-first",
+    "title": "I make scientific data work faster and easier to trust.",
+    "section": "Scientist first",
+    "text": "Scientist first\nI started at the bench in analytical and environmental toxicology at the University of Alberta, using high-resolution mass spectrometry and cell-based assays to trace the toxicity of oil sands process-affected water, with 2 peer-reviewed publications. I then spent six years in regulated environmental consulting at Hatfield and WSP across 30+ projects in mining, municipal wastewater, and contaminated sites, including a US EPA Superfund site: designing studies, sampling in the field, working with commercial labs, and reporting to regulators. I’m a Registered Professional Biologist, and in 2026 I completed a Master of Data Science at UBC, including a capstone with BC Children’s Hospital Research Institute on inflammatory bowel disease."
+  },
+  {
+    "objectID": "index.html#experience-and-training",
+    "href": "index.html#experience-and-training",
+    "title": "I make scientific data work faster and easier to trust.",
+    "section": "Experience and training",
+    "text": "Experience and training"
   }
 ]
