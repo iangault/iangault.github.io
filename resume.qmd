@@ -93,6 +93,10 @@ Client names are withheld for confidentiality.
 - Built a 9-part reproducible R/Quarto portfolio translating consulting water chemistry workflows into a documented data science practice: a regression framework, nonlinear trend detection (GAM, GAMM, changepoint, piecewise, LOESS/k-NN) with AIC-based model selection and residual diagnostics, PCA-based multivariate screening, regulatory compliance screening, and data harmonization.
 - See [Modelling Beyond a Straight Line](projects/vignette-non-linear-trends/index.qmd), [Temporal Trend Analysis](projects/vignette-temporal-trends/index.qmd), and [Water Quality Data Harmonization](projects/wq-harmonization/index.qmd).
 
+**Police Service Year-End Review: R, SQL & Power BI** \| Independent project (synthetic data) \| Nov 2026
+
+- Built an R and SQL (DuckDB) pipeline that cleans ~23K crime incidents and ~69K calls for service, removes duplicate records, logs 10 data quality issues, and checks referential integrity before export; analysed the results in a three-page Power BI dashboard on a star-schema model with DAX measures (rates per 100K, severity index, year-over-year change, clearance rate). See [Police Service Year-End Review](projects/police-year-end-review/index.qmd).
+
 ### Machine Learning & Data Engineering Projects
 
 **Product Search Assistant (RAG)** \| UBC MDS, with a classmate \| 2026
@@ -145,7 +149,7 @@ Client names are withheld for confidentiality.
 
 **Infrastructure & tools:** Git/GitHub · Docker · Make · CI/CD · AWS (EC2) · agentic coding
 
-**Visualization & communication:** Shiny · Plotly · Quarto and R Markdown · Microsoft Office · scientific writing · presentations · technical reporting for regulatory and non-technical audiences · decision support
+**Visualization & communication:** Power BI (DAX) · Shiny · Plotly · Quarto and R Markdown · Microsoft Office · scientific writing · presentations · technical reporting for regulatory and non-technical audiences · decision support
 
 **Project & team leadership:** Multi-client project coordination · study design · cross-functional team leadership (biologists, GIS specialists, project managers) · budget and timeline management
 
