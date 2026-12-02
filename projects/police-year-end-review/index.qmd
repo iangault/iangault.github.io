@@ -1,0 +1,93 @@
+---
+title: "Police Service Year-End Review"
+description: "A 2025 crime and calls-for-service review for a police executive. Data cleaned in R and SQL (DuckDB), then analysed in a Power BI dashboard built on DAX measures. Synthetic data."
+author: "Ian Gault"
+date: "2026-12-01"
+categories: [Dashboards, Power BI, DAX, R, SQL, DuckDB, data quality]
+image: "police_review_thumbnail.svg"
+toc: true
+---
+
+<div style="margin-bottom: 1.5rem;">
+[Dashboard (PDF)](dashboard-police-service.pdf){.btn .btn-primary target="_blank" rel="noopener" style="margin-right: 0.5rem; font-size: 1rem;"}
+[View on GitHub](https://github.com/iangault/police-year-end-review){.btn .btn-secondary style="font-size: 1rem;"}
+</div>
+
+[![Crime overview page of the Power BI dashboard](dashboard-overview.png){fig-alt="Power BI dashboard page with year, district and offence category slicers, four KPI cards, a monthly trend line by offence category, an offence breakdown, and a map of incident rates by neighbourhood"}](dashboard-police-service.pdf)
+
+A practice project: a 2025 year-end review of crime incidents and calls for service, written for a police executive. R cleans the raw extracts, SQL (DuckDB) removes duplicates and checks data quality, and Power BI does the analysis, with every metric written as a DAX measure so it responds to the slicers.
+
+The scenario, neighbourhoods and numbers are synthetic practice material. The project is not affiliated with or produced by any police service.
+
+## The question
+
+The executive needed to decide:
+
+1. which neighbourhoods to prioritise for a 2026 place-based problem-solving initiative, and
+2. whether to expand a Mental Health Diversion pilot that routes eligible calls to a crisis line instead of a patrol unit.
+
+The inputs were four raw extracts: about 23,000 crime incidents, 69,000 calls for service, a neighbourhood lookup with population, and offence severity weights.
+
+## How it fits together
+
+```
+data/raw/*.csv
+   ↓
+R             clean dates, codes and names
+   ↓  ↑       (hands tables to DuckDB and gets results back)
+SQL           remove duplicate incidents, count data quality issues,
+   ↓          check every row joins to its lookup
+data/processed/
+   ↓
+Power BI      star-schema model; all metrics are DAX measures
+```
+
+- **R** handles the text cleaning: mixed date formats, time zones, and inconsistent codes and spellings.
+- **SQL** handles the rules that read naturally as queries: keep the latest version of each incident, count each data quality issue, and confirm nothing will fail to join in Power BI. The script stops before export if any check fails.
+- **Power BI** does the analysis. Rates per 100,000, the Severity Index, year-over-year change, clearance rate and response times are DAX measures on a star-schema model with a marked date table.
+
+## Data quality
+
+The raw extracts had the kinds of problems real ones do. A SQL query counts each issue, and the pipeline saves the results as a log alongside the cleaned tables.
+
+| Issue | Table | Rows | Action taken |
+|---|---|---:|---|
+| Received time in a second format (YYYY/MM/DD h:mm AM/PM) | Calls | 6,859 | Both formats parsed to one datetime |
+| Negative response time | Calls | 178 | Sign flipped (medians matched the positive values by priority) |
+| Priority written as P1 to P5 | Calls | 4,945 | P removed |
+| Dispatched coded 1/0 instead of Y/N | Calls | 20,688 | Both converted to TRUE/FALSE |
+| Neighbourhood spelled differently from the lookup | Calls | 8,547 | Spacing, case, periods and Saint/St standardised |
+| Occurrence date unreadable or outside 2023 to 2025 | Incidents | 6 | Row removed |
+| Duplicate or older versions of the same incident | Incidents | 383 | Kept the latest version |
+| Offence type not matching the severity weights list | Incidents | 605 | Spelling and case variants mapped to one label |
+| Neighbourhood blank or "Unknown" | Incidents | 141 | Filled in from the block ID prefix |
+| Cleared left blank | Incidents | 224 | Treated as not cleared (assumption) |
+
+## The dashboard
+
+Three pages: a crime overview, calls for service with the Mental Health Diversion pilot, and a comparison of 2025 against the two previous years by offence type. Power BI's "Publish to web" needs a paid work account, so the dashboard is shown here as a PDF export from Power BI Desktop. The `.pbix` file is in the [GitHub repository](https://github.com/iangault/police-year-end-review) for anyone with Power BI Desktop who wants to use the slicers.
+
+<iframe
+  src="dashboard-police-service.pdf"
+  style="width: 100%; height: 80vh; border: none;"
+  title="Police year-end review dashboard (PDF)">
+</iframe>
+
+<a href="dashboard-police-service.pdf" target="_blank" rel="noopener">Open the PDF in a new tab</a>
+
+## Findings
+
+- **Crime fell in 2025, led by violent crime.** Total incidents fell 4.0% from 2024 (7,765 to 7,456). Violent incidents fell 9.3%, with decreases in every violent offence type.
+- **Shoplifting is the main increase.** Property crime was flat overall (+0.1%), but shoplifting rose for a second year in a row (914, 1,184, 1,376).
+- **Neighbourhoods for 2026:** Portage Centre, Exchange Quarter and Point Douglas East. Each combines a high rate per 100,000 residents with enough incidents for an initiative to make a measurable difference. The neighbourhood with the highest rate had only 410 residents and 57 incidents, so its rate was too unstable to act on alone.
+- **Mental Health Diversion pilot: expand, with monitoring.** From June to December 2025, dispatched Mental Health calls fell 37% compared with the same months in 2023 and 2024, while total Mental Health calls stayed about the same. The change was in how calls were handled, not in demand. The comparison doesn't prove cause and effect, and the data doesn't show outcomes for the people referred.
+- **A coding change, not a trend:** a new "Wellness Check" call type started in March 2025, and Unknown Trouble calls fell at the same time.
+
+## Technical stack
+
+| Area | Tools |
+|---|---|
+| Cleaning | R (tidyverse, lubridate, janitor) |
+| Deduplication and checks | SQL in DuckDB, run from R through DBI |
+| Model and metrics | Power BI Desktop, DAX, star schema with a marked date table |
+| Reporting | Power BI dashboard, Word briefing note |

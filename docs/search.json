@@ -60,7 +60,7 @@
     "href": "projects/index.html",
     "title": "Projects",
     "section": "",
-    "text": "All\n  Water Quality\n  Dashboards\n  Machine Learning\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCredit Card Default Risk\n\n\n\nMachine Learning\n\nPython\n\nClassification\n\nCost-sensitive learning\n\nSHAP\n\nStreamlit\n\n\n\nA model that predicts which credit card clients will miss a payment, with a cutoff chosen from what each kind of mistake costs, and a Streamlit app to try it.\n\n\n\nOct 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIBD Mycobiome Dashboard\n\n\n\nDashboards\n\nR\n\nShiny\n\nQuarto\n\nstatistics\n\nbioinformatics\n\ndata visualization\n\n\n\nIBD study data sat in four separate sources. With a UBC capstone team, I built a pipeline and dashboard for BC Children’s Hospital Research Institute.\n\n\n\nSep 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nProduct Search RAG\n\n\n\nMachine Learning\n\nPython\n\nNLP\n\ninformation retrieval\n\nRAG\n\nLLM\n\nStreamlit\n\n\n\nA Streamlit app comparing keyword, semantic, and hybrid product search, with RAG answers from product reviews.\n\n\n\nSep 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nModelling Beyond a Straight Line\n\n\n\nWater Quality\n\nR\n\nstatistics\n\nenvironmental science\n\nregression\n\n\n\nMany water-quality trends curve, plateau, or shift. I wrote a guide that pairs each method, from piecewise regression to GAMs, with a case study, and covers how to choose which model belongs in a report.\n\n\n\nAug 20, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nTemporal Trend Analysis\n\n\n\nWater Quality\n\nR\n\nstatistics\n\nenvironmental science\n\ntime series\n\n\n\nA reproducible R workflow for detecting linear, monotonic water-quality trends and comparing them across monitoring areas.\n\n\n\nAug 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nTempTales: Global Temperature Explorer\n\n\n\nDashboards\n\nPython\n\nShiny\n\nDuckDB\n\nAltair\n\nPlotly\n\nCI/CD\n\nLLM\n\ndata visualization\n\n\n\nAn interactive Python Shiny dashboard for exploring 150 years of global temperature trends, with an AI assistant.\n\n\n\nMay 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nWater Quality Data Harmonization Pipeline\n\n\n\nWater Quality\n\nR\n\nETL\n\nenvironmental science\n\n\n\nMulti-lab data arrive with mixed units and naming. I built a reproducible R pipeline that standardizes them. It reflects a pipeline pattern I’ve applied across multiple projects.\n\n\n\nJan 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nMIT Capstone: Applied Data Science — Leveraging AI for Decision-making\n\n\n\nMachine Learning\n\ndata science\n\npresentation\n\n\n\nCustomer segmentation using PCA, t-SNE, and five clustering methods, compared by silhouette score.\n\n\n\nDec 1, 2023\n\n\n\n\n\n\nNo matching items"
+    "text": "All\n  Water Quality\n  Dashboards\n  Machine Learning\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPolice Service Year-End Review\n\n\n\nDashboards\n\nPower BI\n\nDAX\n\nR\n\nSQL\n\nDuckDB\n\ndata quality\n\n\n\nA 2025 crime and calls-for-service review for a police executive. Data cleaned in R and SQL (DuckDB), then analysed in a Power BI dashboard built on DAX measures. Synthetic data.\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nCredit Card Default Risk\n\n\n\nMachine Learning\n\nPython\n\nClassification\n\nCost-sensitive learning\n\nSHAP\n\nStreamlit\n\n\n\nA model that predicts which credit card clients will miss a payment, with a cutoff chosen from what each kind of mistake costs, and a Streamlit app to try it.\n\n\n\nOct 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIBD Mycobiome Dashboard\n\n\n\nDashboards\n\nR\n\nShiny\n\nQuarto\n\nstatistics\n\nbioinformatics\n\ndata visualization\n\n\n\nIBD study data sat in four separate sources. With a UBC capstone team, I built a pipeline and dashboard for BC Children’s Hospital Research Institute.\n\n\n\nSep 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nProduct Search RAG\n\n\n\nMachine Learning\n\nPython\n\nNLP\n\ninformation retrieval\n\nRAG\n\nLLM\n\nStreamlit\n\n\n\nA Streamlit app comparing keyword, semantic, and hybrid product search, with RAG answers from product reviews.\n\n\n\nSep 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nModelling Beyond a Straight Line\n\n\n\nWater Quality\n\nR\n\nstatistics\n\nenvironmental science\n\nregression\n\n\n\nMany water-quality trends curve, plateau, or shift. I wrote a guide that pairs each method, from piecewise regression to GAMs, with a case study, and covers how to choose which model belongs in a report.\n\n\n\nAug 20, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nTemporal Trend Analysis\n\n\n\nWater Quality\n\nR\n\nstatistics\n\nenvironmental science\n\ntime series\n\n\n\nA reproducible R workflow for detecting linear, monotonic water-quality trends and comparing them across monitoring areas.\n\n\n\nAug 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nTempTales: Global Temperature Explorer\n\n\n\nDashboards\n\nPython\n\nShiny\n\nDuckDB\n\nAltair\n\nPlotly\n\nCI/CD\n\nLLM\n\ndata visualization\n\n\n\nAn interactive Python Shiny dashboard for exploring 150 years of global temperature trends, with an AI assistant.\n\n\n\nMay 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nWater Quality Data Harmonization Pipeline\n\n\n\nWater Quality\n\nR\n\nETL\n\nenvironmental science\n\n\n\nMulti-lab data arrive with mixed units and naming. I built a reproducible R pipeline that standardizes them. It reflects a pipeline pattern I’ve applied across multiple projects.\n\n\n\nJan 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nMIT Capstone: Applied Data Science — Leveraging AI for Decision-making\n\n\n\nMachine Learning\n\ndata science\n\npresentation\n\n\n\nCustomer segmentation using PCA, t-SNE, and five clustering methods, compared by silhouette score.\n\n\n\nDec 1, 2023\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/product-search-rag/index.html",
@@ -432,5 +432,54 @@
     "title": "I make scientific data work faster and easier to trust.",
     "section": "Experience and training",
     "text": "Experience and training"
+  },
+  {
+    "objectID": "projects/police-year-end-review/index.html",
+    "href": "projects/police-year-end-review/index.html",
+    "title": "Police Service Year-End Review",
+    "section": "",
+    "text": "Dashboard (PDF) View on GitHub\nA practice project: a 2025 year-end review of crime incidents and calls for service, written for a police executive. R cleans the raw extracts, SQL (DuckDB) removes duplicates and checks data quality, and Power BI does the analysis, with every metric written as a DAX measure so it responds to the slicers.\nThe scenario, neighbourhoods and numbers are synthetic practice material. The project is not affiliated with or produced by any police service."
+  },
+  {
+    "objectID": "projects/police-year-end-review/index.html#the-question",
+    "href": "projects/police-year-end-review/index.html#the-question",
+    "title": "Police Service Year-End Review",
+    "section": "The question",
+    "text": "The question\nThe executive needed to decide:\n\nwhich neighbourhoods to prioritise for a 2026 place-based problem-solving initiative, and\nwhether to expand a Mental Health Diversion pilot that routes eligible calls to a crisis line instead of a patrol unit.\n\nThe inputs were four raw extracts: about 23,000 crime incidents, 69,000 calls for service, a neighbourhood lookup with population, and offence severity weights."
+  },
+  {
+    "objectID": "projects/police-year-end-review/index.html#how-it-fits-together",
+    "href": "projects/police-year-end-review/index.html#how-it-fits-together",
+    "title": "Police Service Year-End Review",
+    "section": "How it fits together",
+    "text": "How it fits together\ndata/raw/*.csv\n   ↓\nR             clean dates, codes and names\n   ↓  ↑       (hands tables to DuckDB and gets results back)\nSQL           remove duplicate incidents, count data quality issues,\n   ↓          check every row joins to its lookup\ndata/processed/\n   ↓\nPower BI      star-schema model; all metrics are DAX measures\n\nR handles the text cleaning: mixed date formats, time zones, and inconsistent codes and spellings.\nSQL handles the rules that read naturally as queries: keep the latest version of each incident, count each data quality issue, and confirm nothing will fail to join in Power BI. The script stops before export if any check fails.\nPower BI does the analysis. Rates per 100,000, the Severity Index, year-over-year change, clearance rate and response times are DAX measures on a star-schema model with a marked date table."
+  },
+  {
+    "objectID": "projects/police-year-end-review/index.html#data-quality",
+    "href": "projects/police-year-end-review/index.html#data-quality",
+    "title": "Police Service Year-End Review",
+    "section": "Data quality",
+    "text": "Data quality\nThe raw extracts had the kinds of problems real ones do. A SQL query counts each issue, and the pipeline saves the results as a log alongside the cleaned tables.\n\n\n\n\n\n\n\n\n\nIssue\nTable\nRows\nAction taken\n\n\n\n\nReceived time in a second format (YYYY/MM/DD h:mm AM/PM)\nCalls\n6,859\nBoth formats parsed to one datetime\n\n\nNegative response time\nCalls\n178\nSign flipped (medians matched the positive values by priority)\n\n\nPriority written as P1 to P5\nCalls\n4,945\nP removed\n\n\nDispatched coded 1/0 instead of Y/N\nCalls\n20,688\nBoth converted to TRUE/FALSE\n\n\nNeighbourhood spelled differently from the lookup\nCalls\n8,547\nSpacing, case, periods and Saint/St standardised\n\n\nOccurrence date unreadable or outside 2023 to 2025\nIncidents\n6\nRow removed\n\n\nDuplicate or older versions of the same incident\nIncidents\n383\nKept the latest version\n\n\nOffence type not matching the severity weights list\nIncidents\n605\nSpelling and case variants mapped to one label\n\n\nNeighbourhood blank or “Unknown”\nIncidents\n141\nFilled in from the block ID prefix\n\n\nCleared left blank\nIncidents\n224\nTreated as not cleared (assumption)"
+  },
+  {
+    "objectID": "projects/police-year-end-review/index.html#the-dashboard",
+    "href": "projects/police-year-end-review/index.html#the-dashboard",
+    "title": "Police Service Year-End Review",
+    "section": "The dashboard",
+    "text": "The dashboard\nThree pages: a crime overview, calls for service with the Mental Health Diversion pilot, and a comparison of 2025 against the two previous years by offence type. Power BI’s “Publish to web” needs a paid work account, so the dashboard is shown here as a PDF export from Power BI Desktop. The .pbix file is in the GitHub repository for anyone with Power BI Desktop who wants to use the slicers.\n\n\nOpen the PDF in a new tab"
+  },
+  {
+    "objectID": "projects/police-year-end-review/index.html#findings",
+    "href": "projects/police-year-end-review/index.html#findings",
+    "title": "Police Service Year-End Review",
+    "section": "Findings",
+    "text": "Findings\n\nCrime fell in 2025, led by violent crime. Total incidents fell 4.0% from 2024 (7,765 to 7,456). Violent incidents fell 9.3%, with decreases in every violent offence type.\nShoplifting is the main increase. Property crime was flat overall (+0.1%), but shoplifting rose for a second year in a row (914, 1,184, 1,376).\nNeighbourhoods for 2026: Portage Centre, Exchange Quarter and Point Douglas East. Each combines a high rate per 100,000 residents with enough incidents for an initiative to make a measurable difference. The neighbourhood with the highest rate had only 410 residents and 57 incidents, so its rate was too unstable to act on alone.\nMental Health Diversion pilot: expand, with monitoring. From June to December 2025, dispatched Mental Health calls fell 37% compared with the same months in 2023 and 2024, while total Mental Health calls stayed about the same. The change was in how calls were handled, not in demand. The comparison doesn’t prove cause and effect, and the data doesn’t show outcomes for the people referred.\nA coding change, not a trend: a new “Wellness Check” call type started in March 2025, and Unknown Trouble calls fell at the same time."
+  },
+  {
+    "objectID": "projects/police-year-end-review/index.html#technical-stack",
+    "href": "projects/police-year-end-review/index.html#technical-stack",
+    "title": "Police Service Year-End Review",
+    "section": "Technical stack",
+    "text": "Technical stack\n\n\n\n\n\n\n\nArea\nTools\n\n\n\n\nCleaning\nR (tidyverse, lubridate, janitor)\n\n\nDeduplication and checks\nSQL in DuckDB, run from R through DBI\n\n\nModel and metrics\nPower BI Desktop, DAX, star schema with a marked date table\n\n\nReporting\nPower BI dashboard, Word briefing note"
   }
 ]
