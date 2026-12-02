@@ -2,6 +2,7 @@
 title: "Projects"
 listing:
   contents:
+    - "police-year-end-review/index.qmd"
     - "wq-harmonization/index.qmd"
     - "vignette-temporal-trends/index.qmd"
     - "vignette-non-linear-trends/index.qmd"

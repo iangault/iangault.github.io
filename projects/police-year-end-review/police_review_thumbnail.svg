@@ -1,0 +1,40 @@
+<svg width="100%" viewBox="0 0 270 170" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Police year-end review thumbnail</title>
+  <desc>A dashboard sketch: three KPI cards, a monthly trend line for two offence categories, and neighbourhood rate bubbles</desc>
+  <rect width="260" height="160" x="5" y="5" fill="#2e3d3d"/>
+
+  <!-- KPI cards -->
+  <g fill="#e8ddd0" opacity="0.9">
+    <rect x="18" y="18" width="70" height="28" rx="3"/>
+    <rect x="100" y="18" width="70" height="28" rx="3"/>
+    <rect x="182" y="18" width="70" height="28" rx="3"/>
+  </g>
+  <g fill="#2e3d3d">
+    <rect x="25" y="25" width="30" height="4" opacity="0.5"/>
+    <rect x="25" y="33" width="44" height="7"/>
+    <rect x="107" y="25" width="30" height="4" opacity="0.5"/>
+    <rect x="107" y="33" width="34" height="7"/>
+    <rect x="189" y="25" width="30" height="4" opacity="0.5"/>
+    <rect x="189" y="33" width="40" height="7"/>
+  </g>
+
+  <!-- trend panel -->
+  <line x1="22" y1="140" x2="140" y2="140" stroke="#e8ddd0" stroke-width="1.2" opacity="0.5"/>
+  <line x1="22" y1="62" x2="22" y2="140" stroke="#e8ddd0" stroke-width="1.2" opacity="0.5"/>
+  <polyline points="26,84 38,90 50,82 62,78 74,77 86,76 98,70 110,82 122,74 134,85"
+            fill="none" stroke="#d9a441" stroke-width="2.5" stroke-linejoin="round"/>
+  <polyline points="26,118 38,119 50,112 62,110 74,102 86,100 98,96 110,104 122,110 134,116"
+            fill="none" stroke="#b85c38" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- neighbourhood bubbles -->
+  <g stroke="#e8ddd0" stroke-width="0.8" stroke-opacity="0.6">
+    <circle cx="200" cy="98" r="20" fill="#4a7c6f" opacity="0.9"/>
+    <circle cx="222" cy="112" r="14" fill="#7a9e8a" opacity="0.85"/>
+    <circle cx="170" cy="80" r="8" fill="#7a9e8a" opacity="0.8"/>
+    <circle cx="238" cy="78" r="6" fill="#7a9e8a" opacity="0.8"/>
+    <circle cx="165" cy="128" r="6" fill="#7a9e8a" opacity="0.8"/>
+    <circle cx="190" cy="140" r="5" fill="#7a9e8a" opacity="0.8"/>
+    <circle cx="242" cy="140" r="7" fill="#7a9e8a" opacity="0.8"/>
+    <circle cx="160" cy="104" r="4" fill="#7a9e8a" opacity="0.8"/>
+  </g>
+</svg>

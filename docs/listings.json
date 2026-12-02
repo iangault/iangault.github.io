@@ -9,6 +9,7 @@
   {
     "listing": "/projects/index.html",
     "items": [
+      "/projects/police-year-end-review/index.html",
       "/projects/credit-default-risk/index.html",
       "/projects/ibd-mycobiome-dashboard/index.html",
       "/projects/product-search-rag/index.html",
