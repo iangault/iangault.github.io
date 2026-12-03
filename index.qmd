@@ -1,5 +1,5 @@
 ---
-pagetitle: "Ian Gault"
+pagetitle: "Ian Gault - Data Optimization Specialist"
 title-block-style: none
 toc: false
 page-layout: full
@@ -26,17 +26,17 @@ listing:
 ::: {.hero-text}
 
 ::: {.hero-name}
-Ian Gault
+Ian Gault - Data Optimization Specialist
 :::
 
 # I make scientific data work faster and easier to trust. {.hero-headline .unnumbered .unlisted}
 
 ::: {.hero-credentials}
-MSc Analytical & Environmental Toxicology (U of A) · Master of Data Science (UBC) · Registered Professional Biologist (RPBio)
+Master of Data Science (UBC) · MSc Analytical & Environmental Toxicology (U of A) · Registered Professional Biologist (RPBio)
 :::
 
 ::: {.hero-tagline}
-I build pipelines, models, apps, and reports for laboratory, clinical, and environmental data. My pipelines replace manual spreadsheet work and cut repeat analysis time by roughly half. I started at the bench in analytical toxicology and understand how data-generation informs modeling.
+I help clients use data effectively. I build pipelines, models, apps, and reports for lab, clinical, and environmental data. My pipelines replace manual spreadsheet work and cut repeat analysis time by roughly half. I started at the bench in analytical toxicology and understand how data-generation informs modeling.
 :::
 
 ::: {.hero-buttons}
@@ -54,7 +54,7 @@ I build pipelines, models, apps, and reports for laboratory, clinical, and envir
 ::: {.proof-item}
 [Rule-based QA/QC]{.proof-lead}
 
-Replaced manual spot-checks and copy-paste review of large Excel files with a rule-based pipeline, creating an automated and riguoruous workbook of formatted, report-ready tables (adopted on 2 more projects beyond the one it was built for).
+Replaced manual spot-checks and copy-paste review of large Excel files with a rule-based pipeline, creating an automated and rigorous workbook of formatted, report-ready tables (adopted on 2 more projects beyond the one it was built for).
 :::
 
 ::: {.proof-item}
@@ -178,9 +178,9 @@ statistical modelling (descriptive, inferential, and Bayesian), machine learning
 
 ::: {.looking-for}
 
-## What I'm looking for
+## Work with me
 
-I'm looking for a role on a team that works with lab, field, clinical, or monitoring data, where I can turn the manual, repeated parts of the work into pipelines people trust and keep using.
+Is your organization looking for cost-effective, reliable, and repeatable solutions to its data management problems? I work with lab, field, clinical, and monitoring data, turning the manual, repeated parts of the work into pipelines people trust and keep using. You can reach me below.
 
 ::: {.hero-buttons}
 [Email me](mailto:iggault@gmail.com){.btn .btn-primary}

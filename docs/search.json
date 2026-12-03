@@ -333,7 +333,7 @@
     "href": "index.html",
     "title": "I make scientific data work faster and easier to trust.",
     "section": "",
-    "text": "Ian Gault\n\n\n\n\nMSc Analytical & Environmental Toxicology (U of A) · Master of Data Science (UBC) · Registered Professional Biologist (RPBio)\n\n\nI build pipelines, models, apps, and reports for laboratory, clinical, and environmental data. My pipelines replace manual spreadsheet work and cut repeat analysis time by roughly half. I started at the bench in analytical toxicology and understand how data-generation informs modeling.\n\n\nSee my projects Resume Publications"
+    "text": "Ian Gault - Data Optimization Specialist\n\n\n\n\nMaster of Data Science (UBC) · MSc Analytical & Environmental Toxicology (U of A) · Registered Professional Biologist (RPBio)\n\n\nI help clients use data effectively. I build pipelines, models, apps, and reports for lab, clinical, and environmental data. My pipelines replace manual spreadsheet work and cut repeat analysis time by roughly half. I started at the bench in analytical toxicology and understand how data-generation informs modeling.\n\n\nSee my projects Resume Publications"
   },
   {
     "objectID": "index.html#how-i-work",
@@ -481,5 +481,12 @@
     "title": "Police Service Year-End Review",
     "section": "Technical stack",
     "text": "Technical stack\n\n\n\n\n\n\n\nArea\nTools\n\n\n\n\nCleaning\nR (tidyverse, lubridate, janitor)\n\n\nDeduplication and checks\nSQL in DuckDB, run from R through DBI\n\n\nModel and metrics\nPower BI Desktop, DAX, star schema with a marked date table\n\n\nReporting\nPower BI dashboard, Word briefing note"
+  },
+  {
+    "objectID": "index.html#work-with-me",
+    "href": "index.html#work-with-me",
+    "title": "I make scientific data work faster and easier to trust.",
+    "section": "Work with me",
+    "text": "Work with me\nIs your organization looking for cost-effective, reliable, and repeatable solutions to its data management problems? I work with lab, field, clinical, and monitoring data, turning the manual, repeated parts of the work into pipelines people trust and keep using. You can reach me below.\n\nEmail me LinkedIn Download Resume"
   }
 ]
